@@ -151,25 +151,25 @@
 </div>
 
 <p align="center">
-  <a target="blank" href="mailto:hello@jdavidev.com">
+  <a target="_blank" href="mailto:hello@jdavidev.com">
     <img
       src="https://img.shields.io/badge/hello%40jdavidev.com-2F3E46?style=plastic"
       alt="Email corporativo"
     />
   </a>
-  <a target="blank" href="https://wa.link/qor0qi">
+  <a target="_blank" href="https://wa.link/qor0qi">
     <img
       src="https://img.shields.io/badge/WhatsApp-%2325D366.svg?style=plastic&logo=whatsapp&logoColor=white"
       alt="WhatsApp"
     />
   </a>
-  <a target="blank" href="https://www.linkedin.com/in/jdavidevcode/">
+  <a target="_blank" href="https://www.linkedin.com/in/jdavidevcode/">
     <img
       src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white"
       alt="LinkedIn"
     />
   </a>
-  <a target="blank" href="https://jdavidev.com">
+  <a target="_blank" href="https://jdavidev.com">
     <img
       src="https://img.shields.io/badge/jdavidev.com-8A2BE2?style=plastic"
       alt="Web JDaviDev"
