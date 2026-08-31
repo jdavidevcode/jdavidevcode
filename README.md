@@ -31,10 +31,10 @@
 
 <p>
   Progetto e sviluppo piattaforme web, prodotti SaaS, API REST, dashboard e
-  sistemi IoT. Lavoro principalmente con TypeScript, Vue, Nuxt, Node.js,
-  NestJS, PostgreSQL, MongoDB, MQTT, EMQX, Docker e Linux. Partecipo anche
-  all'integrazione di sensori, sistemi embedded, firmware e hardware quando il
-  prodotto richiede un'interazione con il mondo fisico.
+  sistemi IoT. Lavoro principalmente con C/C++ (per firmware ed embedded),
+  TypeScript, Vue, Nuxt, Node.js, NestJS, PostgreSQL, MongoDB, MQTT, EMQX, Docker e Linux.
+  Inoltre, mi occupo dell'integrazione diretta di sensori, sistemi embedded e hardware
+  quando il software deve interagire con il mondo fisico.
 </p>
 
 <p>
@@ -54,7 +54,7 @@
   </li>
   <li>
     <b>IoT e sistemi embedded:</b>
-    sensori, firmware, MQTT, EMQX, telemetria, allarmi e integrazione di dispositivi.
+    sviluppo firmware in C/C++, integrazione sensori, protocolli MQTT e EMQX, telemetria e allarmi.
   </li>
   <li>
     <b>Architettura software e Product Engineering:</b>
@@ -78,10 +78,8 @@
       </h3>
       <p><b>WineTech · SaaS · IoT</b></p>
       <p>
-        Iniziativa WineTech di cui sono co-fondatore e responsabile
-        tecnologico. Il lavoro attuale comprende la definizione del prodotto,
-        l'architettura e lo sviluppo iniziale dei moduli VitiCore, VitiMonitor e
-        WineTech IoT Lab.
+        Progettazione dell'architettura e sviluppo software/IoT per la digitalizzazione
+        dei processi del settore vitivinicolo. Realizzazione di moduli cloud e sistemi di telemetria per il monitoraggio in tempo reale.
       </p>
     </td>
     <td width="33%" valign="top">
@@ -92,10 +90,9 @@
       </h3>
       <p><b>Catena del freddo · Telemetria · MQTT</b></p>
       <p>
-        Piattaforma IoT end-to-end che integra dispositivi,
-        firmware, MQTT, servizi backend, storico dati, allarmi e dashboard
-        in tempo reale. Il suo MVP funzionale ha connesso 15 dispositivi durante un
-        pilota operativo.
+        Sviluppo di una piattaforma IoT end-to-end con firmware C/C++,
+        integrazione MQTT, servizi backend, gestione allarmi e dashboard
+        in tempo reale per il tracciamento della catena del freddo.
       </p>
     </td>
     <td width="33%" valign="top">
@@ -116,7 +113,7 @@
 
 <p>
   🔭 <b>A cosa sto lavorando:</b>
-  definizione e sviluppo delle basi tecnologiche di soluzioni SaaS, IoT e piattaforme di Gestione Operativa STR da Roma.
+  progettazione e sviluppo di architetture software SaaS, firmware C/C++ per dispositivi IoT e piattaforme gestionali da Roma.
 </p>
 
 <div id="user-content-toc">
