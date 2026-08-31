@@ -1,6 +1,6 @@
 <h1 align="center">
   <b>
-    Hola, soy
+    Ciao, sono
     <a href="https://jdavidev.com" target="blank">David Hernández</a>
   </b>
   <img
@@ -10,122 +10,120 @@
 </h1>
 
 <h3 align="center">
-  Desarrollador de Software | Ingeniero Electrónico | Magíster en Industria 4.0
+  Sviluppatore Software | Ingegnere Elettronico | Master in Industria 4.0
 </h3>
 
 <p align="center">
-  Diseño productos tecnológicos que conectan software, APIs, datos,
-  infraestructura, firmware y dispositivos IoT.
+  Progetto prodotti tecnologici che connettono software, API, dati,
+  infrastruttura, firmware e dispositivi IoT.
 </p>
 
 <br/>
 
-<h2>Sobre mí</h2>
+<h2>Su di me</h2>
 
 <p>
-  Soy Desarrollador de Software e Ingeniero Electrónico, Magíster en Industria
-  4.0, y actualmente vivo en Roma, Italia. Mi trayectoria combina desarrollo
-  Full-Stack, electrónica, operaciones tecnológicas e integración de sistemas
-  conectados.
+  Sono uno Sviluppatore Software e Ingegnere Elettronico, con un Master in Industria
+  4.0, e attualmente vivo a Roma, Italia. Il mio percorso unisce sviluppo
+  Full-Stack, elettronica, operazioni tecnologiche e integrazione di sistemi
+  connessi.
 </p>
 
 <p>
-  Diseño y desarrollo plataformas web, productos SaaS, APIs REST, dashboards y
-  sistemas IoT. Trabajo principalmente con TypeScript, Vue, Nuxt, Node.js,
-  NestJS, PostgreSQL, MongoDB, MQTT, EMQX, Docker y Linux. También participo en
-  la integración de sensores, sistemas embebidos, firmware y hardware cuando el
-  producto necesita interactuar con el mundo físico.
+  Progetto e sviluppo piattaforme web, prodotti SaaS, API REST, dashboard e
+  sistemi IoT. Lavoro principalmente con TypeScript, Vue, Nuxt, Node.js,
+  NestJS, PostgreSQL, MongoDB, MQTT, EMQX, Docker e Linux. Partecipo anche
+  all'integrazione di sensori, sistemi embedded, firmware e hardware quando il
+  prodotto richiede un'interazione con il mondo fisico.
 </p>
 
 <p>
-  Mi trabajo no se limita a implementar funcionalidades aisladas. Analizo el
-  problema, defino requisitos y límites del MVP, modelo el dominio, propongo una
-  arquitectura proporcional y organizo el desarrollo mediante incrementos
-  pequeños y verificables. Priorizo la mantenibilidad, seguridad, trazabilidad,
-  documentación técnica y evolución sostenible de cada producto.
+  Il mio lavoro non si limita all'implementazione di funzionalità isolate. Analizzo il
+  problema, definisco i requisiti e i limiti dell'MVP, modello il dominio, propongo
+  un'architettura proporzionata e organizzo lo sviluppo attraverso piccoli incrementi
+  verificabili. Do priorità alla manutenibilità, alla sicurezza, alla tracciabilità, alla
+  documentazione tecnica e all'evoluzione sostenibile di ciascun prodotto.
 </p>
 
-<h2>Áreas en las que trabajo</h2>
+<h2>Aree di specializzazione</h2>
 
 <ul>
   <li>
-    <b>Desarrollo Full-Stack:</b>
-    aplicaciones web, plataformas SaaS, dashboards, servicios backend y APIs REST.
+    <b>Sviluppo Full-Stack:</b>
+    applicazioni web, piattaforme SaaS, dashboard, servizi backend e API REST.
   </li>
   <li>
-    <b>IoT y sistemas embebidos:</b>
-    sensores, firmware, MQTT, EMQX, telemetría, alarmas e integración de dispositivos.
+    <b>IoT e sistemi embedded:</b>
+    sensori, firmware, MQTT, EMQX, telemetria, allarmi e integrazione di dispositivi.
   </li>
   <li>
-    <b>Arquitectura de software y Product Engineering:</b>
-    Product Discovery, definición de MVP, modelado de dominio, ADR y vertical slices.
+    <b>Architettura software e Product Engineering:</b>
+    Product Discovery, definizione dell'MVP, modellazione di dominio, ADR e vertical slice.
   </li>
   <li>
-    <b>Infraestructura y despliegue:</b>
-    Docker, Linux, configuración de reverse proxy y entornos reproducibles.
+    <b>Infrastruttura e deployment:</b>
+    Docker, Linux, configurazione di reverse proxy e ambienti riproducibili.
   </li>
 </ul>
 
-<h2>Proyectos destacados</h2>
+<h2>Progetti in evidenza</h2>
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.com/proyectos/verdotics-winetech-iot/">
-          Verdotics
+        <a href="https://jdavidev.com/progetti/piattaforma-saas-winetech-iot/">
+          WineTech IoT
         </a>
       </h3>
       <p><b>WineTech · SaaS · IoT</b></p>
       <p>
-        Emprendimiento WineTech del que soy cofundador y responsable
-        tecnológico. El trabajo actual comprende definición de producto,
-        arquitectura y desarrollo inicial de VitiCore, VitiMonitor y
-        Verdotics IoT Lab.
+        Iniziativa WineTech di cui sono co-fondatore e responsabile
+        tecnologico. Il lavoro attuale comprende la definizione del prodotto,
+        l'architettura e lo sviluppo iniziale dei moduli VitiCore, VitiMonitor e
+        WineTech IoT Lab.
       </p>
     </td>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.com/proyectos/antel-iot-cadena-frio/">
+        <a href="https://jdavidev.com/progetti/sistema-iot-catena-del-freddo/">
           Antel IoT
         </a>
       </h3>
-      <p><b>Cadena de frío · Telemetría · MQTT</b></p>
+      <p><b>Catena del freddo · Telemetria · MQTT</b></p>
       <p>
-        Plataforma IoT de extremo a extremo que integra dispositivos,
-        firmware, MQTT, servicios backend, históricos, alarmas y dashboards
-        en tiempo real. Su MVP funcional conectó 15 dispositivos durante un
-        piloto operativo.
+        Piattaforma IoT end-to-end che integra dispositivi,
+        firmware, MQTT, servizi backend, storico dati, allarmi e dashboard
+        in tempo reale. Il suo MVP funzionale ha connesso 15 dispositivi durante un
+        pilota operativo.
       </p>
     </td>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.com/proyectos/veclean-operaciones-str/">
-          VeClean
+        <a href="https://jdavidev.com/progetti/piattaforma-gestione-operativa-str/">
+          Gestione Operativa STR
         </a>
       </h3>
       <p><b>Hospitality Tech · Product Discovery</b></p>
       <p>
-        Product Discovery, modelado de dominio y arquitectura del MVP para
-        coordinar operaciones STR, asignaciones, checklists, evidencias,
-        incidencias y procesos de verificación.
+        Product Discovery, modellazione di dominio e architettura dell'MVP per
+        coordinare operazioni STR, assegnazioni, checklist, evidenze,
+        incidenti e processi di verifica.
       </p>
     </td>
   </tr>
 </table>
 
 <p>
-  🔭 <b>En qué estoy trabajando:</b>
-  definición y construcción de las bases tecnológicas de Verdotics y VeClean
-  desde Roma.
+  🔭 <b>A cosa sto lavorando:</b>
+  definizione e sviluppo delle basi tecnologiche di soluzioni SaaS, IoT e piattaforme di Gestione Operativa STR da Roma.
 </p>
 
-<!-- Tecnologías -->
 <div id="user-content-toc">
   <ul align="center">
     <summary>
       <h2 style="display: inline-block">
-        Tecnologías con las que trabajo 👨🏻‍💻
+        Tecnologie con cui lavoro 👨🏻‍💻
       </h2>
     </summary>
   </ul>
@@ -139,12 +137,11 @@
   </a>
 </p>
 
-<!-- Contacto -->
 <div id="user-content-toc">
   <ul align="center">
     <summary>
       <h2 style="display: inline-block">
-        Conecta conmigo 🤝
+        Connettiti con me 🤝
       </h2>
     </summary>
   </ul>
@@ -154,7 +151,7 @@
   <a target="_blank" href="mailto:hello@jdavidev.com">
     <img
       src="https://img.shields.io/badge/hello%40jdavidev.com-2F3E46?style=plastic"
-      alt="Email corporativo"
+      alt="Email aziendale"
     />
   </a>
   <a target="_blank" href="https://wa.link/qor0qi">
@@ -172,7 +169,7 @@
   <a target="_blank" href="https://jdavidev.com">
     <img
       src="https://img.shields.io/badge/jdavidev.com-8A2BE2?style=plastic"
-      alt="Web JDaviDev"
+      alt="Sito web JDaviDev"
     />
   </a>
 </p>
