@@ -10,7 +10,7 @@
 </h1>
 
 <h3 align="center">
-  Sviluppatore Software | Ingegnere Elettronico | Master in Industria 4.0
+  Sviluppatore Software Full-Stack | Ingegnere Elettronico | Master Universitario in Industria 4.0
 </h3>
 
 <p align="center">
