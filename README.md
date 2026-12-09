@@ -1,7 +1,7 @@
 <h1 align="center">
   <b>
     Ciao, sono
-    <a href="https://jdavidev.com" target="blank">David Hernández</a>
+    <a href="https://jdavidev.it" target="blank">David Hernández</a>
   </b>
   <img
     src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif"
