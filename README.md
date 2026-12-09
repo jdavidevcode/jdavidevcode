@@ -72,7 +72,7 @@
   <tr>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.it/progetti/piattaforma-saas-iot-vitivinicola/">
+        <a target="_blank" rel="noopener noreferrer" href="https://jdavidev.it/progetti/piattaforma-saas-iot-vitivinicola/">
           WineTech IoT
         </a>
       </h3>
@@ -84,7 +84,7 @@
     </td>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.it/progetti/sistema-iot-catena-freddo-farmaceutica/">
+        <a target="_blank" rel="noopener noreferrer" href="https://jdavidev.it/progetti/sistema-iot-catena-freddo-farmaceutica/">
           Antel IoT
         </a>
       </h3>
@@ -97,7 +97,7 @@
     </td>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.it/progetti/piattaforma-gestione-operativa-affitti-brevi/">
+        <a target="_blank" rel="noopener noreferrer" href="https://jdavidev.it/progetti/piattaforma-gestione-operativa-affitti-brevi/">
           Gestione Operativa STR
         </a>
       </h3>
