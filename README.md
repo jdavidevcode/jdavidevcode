@@ -10,7 +10,7 @@
 </h1>
 
 <h3 align="center">
-  Sviluppatore Software Full-Stack | Ingegnere Elettronico | Master Universitario in Industria 4.0
+  Electronic Engineer | Embedded Systems & IoT | Full-Stack Software Developer | Master in Industry 4.0
 </h3>
 
 <p align="center">
@@ -72,7 +72,7 @@
   <tr>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.com/progetti/piattaforma-saas-winetech-iot/">
+        <a href="https://jdavidev.it/progetti/piattaforma-saas-iot-vitivinicola/">
           WineTech IoT
         </a>
       </h3>
@@ -84,7 +84,7 @@
     </td>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.com/progetti/sistema-iot-catena-del-freddo/">
+        <a href="https://jdavidev.it/progetti/sistema-iot-catena-freddo-farmaceutica/">
           Antel IoT
         </a>
       </h3>
@@ -97,7 +97,7 @@
     </td>
     <td width="33%" valign="top">
       <h3>
-        <a href="https://jdavidev.com/progetti/piattaforma-gestione-operativa-str/">
+        <a href="https://jdavidev.it/progetti/piattaforma-gestione-operativa-affitti-brevi/">
           Gestione Operativa STR
         </a>
       </h3>
@@ -145,9 +145,9 @@
 </div>
 
 <p align="center">
-  <a target="_blank" href="mailto:hello@jdavidev.com">
+  <a target="_blank" href="mailto:hello@jdavidev.it">
     <img
-      src="https://img.shields.io/badge/hello%40jdavidev.com-2F3E46?style=plastic"
+      src="https://img.shields.io/badge/hello%40jdavidev.it-2F3E46?style=plastic"
       alt="Email aziendale"
     />
   </a>
@@ -163,9 +163,9 @@
       alt="LinkedIn"
     />
   </a>
-  <a target="_blank" href="https://jdavidev.com">
+  <a target="_blank" href="https://jdavidev.it">
     <img
-      src="https://img.shields.io/badge/jdavidev.com-8A2BE2?style=plastic"
+      src="https://img.shields.io/badge/jdavidev.it-8A2BE2?style=plastic"
       alt="Sito web JDaviDev"
     />
   </a>
