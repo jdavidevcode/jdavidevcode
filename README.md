@@ -10,7 +10,7 @@
 </h1>
 
 <h3 align="center">
-  Electronic Engineer | Embedded Systems & IoT | Full-Stack Software Developer | Master in Industry 4.0
+  Electronic Engineer | Master in Industry 4.0 | Embedded Systems & IoT | Full-Stack Software Developer
 </h3>
 
 <p align="center">
@@ -157,7 +157,7 @@
       alt="WhatsApp"
     />
   </a>
-  <a target="_blank" href="https://www.linkedin.com/in/jdavidevcode/">
+  <a target="_blank" href="https://www.linkedin.com/in/jdavide/">
     <img
       src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white"
       alt="LinkedIn"
