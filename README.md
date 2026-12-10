@@ -151,7 +151,7 @@
       alt="Email aziendale"
     />
   </a>
-  <a target="_blank" href="https://wa.link/qor0qi">
+  <a target="_blank" href="https://wa.link/xkduqw/">
     <img
       src="https://img.shields.io/badge/WhatsApp-%2325D366.svg?style=plastic&logo=whatsapp&logoColor=white"
       alt="WhatsApp"
