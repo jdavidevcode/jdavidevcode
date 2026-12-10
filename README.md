@@ -157,7 +157,7 @@
       alt="WhatsApp"
     />
   </a>
-  <a target="_blank" href="https://www.linkedin.com/in/jdavide/">
+  <a target="_blank" href="https://www.linkedin.com/in/jdavidev/">
     <img
       src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white"
       alt="LinkedIn"
